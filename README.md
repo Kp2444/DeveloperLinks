@@ -1,5 +1,5 @@
 <a id="top"></a>
-<div align="center"><img src="./assets/developer-atlas-hero.svg" width="100%" alt="The Developer Atlas — a map of tools, platforms and open-source projects">The Developer Atlas
+<div align="center"><img src="atlas-route-map.svg" width="100%" alt="The Developer Atlas — a map of tools, platforms and open-source projects">The Developer Atlas
 A field guide to the tools, systems and projects that help you build better software.
 <p>
   <img src="https://img.shields.io/badge/WEB%20RESOURCES-214%2B-18242D?style=for-the-badge&labelColor=18242D&color=C8F169" alt="214 plus web resources">
@@ -9,7 +9,7 @@ A field guide to the tools, systems and projects that help you build better soft
 </p><sub>CURATED RESOURCE INDEX   /   OPEN-SOURCE FIELD NOTES   /   UPDATED 17 DEC 2026</sub>
 </div>THE IDEA   This is not a leaderboard or a random bookmark dump. It is a practical map: start with the job you need to do, follow the path to a category, then compare the tools and projects that belong there.
 
-<img src="./assets/atlas-route-map.svg" width="100%" alt="A five-stage path: research, design, build, ship and observe">Choose your route
+<img src="atlas-route-map.svg" width="100%" alt="A five-stage path: research, design, build, ship and observe">Choose your route
 01 / THINK	02 / DESIGN	03 / BUILD	04 / OPERATE
 "Explore ideas and intelligence
 Assistants, AI agents, models, RAG and research.
